@@ -1,0 +1,20 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28,
+    "patch": 0
+  },
+  "include": [
+    "test-default.json",
+    "../presets-configs/config-native.json"
+  ],
+  "testPresets": [
+    {
+      "name": "test-native",
+      "description": "Test preset to run test on native",
+      "configurePreset": "config-native-tests",
+      "inherits": ["test-default"]
+    }
+  ]
+}

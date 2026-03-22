@@ -1,0 +1,35 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28,
+    "patch": 0
+  },
+  "include": [
+    "config-default.json"
+  ],
+  "configurePresets": [
+    {
+      "name": "config-x86_64",
+      "description": "Default configuration inherited by other x86_64 configuration presets",
+      "toolchainFile": "/opt/sysroots/x86_64-linux-glibc2.28/toolchain.cmake",
+      "binaryDir": "${sourceDir}/build/build-x86_64/default",
+      "cacheVariables": {
+        "CMAKE_CROSSCOMPILING_EMULATOR": "qemu-x86_64"
+      },
+      "inherits": [
+        "config-default"
+      ]
+    },
+    {
+      "name": "config-x86_64-tests",
+      "description": "Configure project to build x86_64 with testing enabled",
+      "binaryDir": "${sourceDir}/build/build-x86_64/tests",
+      "installDir": "${sourceDir}/output/x86_64/debug/tests",
+      "inherits": [
+        "config-default-testing",
+        "config-x86_64"
+      ]
+    }
+  ]
+}

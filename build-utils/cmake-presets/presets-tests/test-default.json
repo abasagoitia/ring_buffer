@@ -1,0 +1,27 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28,
+    "patch": 0
+  },
+  "testPresets": [
+    {
+      "name": "test-default",
+      "description": "Default test configuration inherited by testing presets",
+      "hidden": true,
+      "output": {
+        "outputOnFailure": true,
+        "shortProgress": true,
+        "outputJUnitFile": "${sourceDir}/output/reports/test_results.xml"
+      },
+      "execution": {
+        "noTestsAction": "error",
+        "stopOnFailure": false,
+        "jobs": 0,
+        "scheduleRandom": true
+      },
+      "configuration": "Debug"
+    }
+  ]
+}

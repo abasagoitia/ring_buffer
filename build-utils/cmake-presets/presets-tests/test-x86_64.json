@@ -1,0 +1,20 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28,
+    "patch": 0
+  },
+  "include": [
+    "test-default.json",
+    "../presets-configs/config-x86_64.json"
+  ],
+  "testPresets": [
+    {
+      "name": "test-x86_64",
+      "description": "Test preset to run test on x86_64",
+      "configurePreset": "config-x86_64-tests",
+      "inherits": ["test-default"]
+    }
+  ]
+}

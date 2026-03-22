@@ -1,0 +1,16 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28,
+    "patch": 0
+  },
+  "buildPresets": [
+    {
+      "name": "build-default",
+      "hidden": true,
+      "description": "Build the project",
+      "jobs": 0
+    }
+  ]
+}

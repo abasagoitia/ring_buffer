@@ -1,0 +1,29 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28,
+    "patch": 0
+  },
+  "include": [
+    "config-default.json"
+  ],
+  "configurePresets": [
+    {
+      "name": "config-native",
+      "description": "Default configuration inherited by other native configuration presets",
+      "binaryDir": "${sourceDir}/build/build-native/default",
+      "cacheVariables": {
+        "CMAKE_CROSSCOMPILING_EMULATOR": "qemu-native"
+      },
+      "inherits": ["config-default"]
+    },
+    {
+      "name": "config-native-tests",
+      "description": "Configure project to build native with testing enabled",
+      "binaryDir": "${sourceDir}/build/build-native/tests",
+      "installDir": "${sourceDir}/output/native/debug/tests",
+      "inherits": ["config-default-testing", "config-native"]
+    }
+  ]
+}

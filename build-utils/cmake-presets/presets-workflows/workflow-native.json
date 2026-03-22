@@ -1,0 +1,58 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28,
+    "patch": 0
+  },
+  "include": [
+    "../presets-configs/config-native.json",
+    "../presets-builds/build-native.json",
+    "../presets-tests/test-native.json"
+  ],
+  "workflowPresets": [
+    {
+      "name": "native-debug",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "config-native"
+        },
+        {
+          "type": "build",
+          "name": "build-native-debug"
+        }
+      ]
+    },
+    {
+      "name": "native-release",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "config-native"
+        },
+        {
+          "type": "build",
+          "name": "build-native-release"
+        }
+      ]
+    },
+    {
+      "name": "native-debug-test",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "config-native-tests"
+        },
+        {
+          "type": "build",
+          "name": "build-native-debug-test"
+        },
+        {
+          "type": "test",
+          "name": "test-native"
+        }
+      ]
+    }
+  ]
+}

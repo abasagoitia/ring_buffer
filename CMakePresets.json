@@ -1,0 +1,12 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28,
+    "patch": 0
+  },
+  "include": [
+    "build-utils/cmake-presets/presets-workflows/workflow-x86_64.json",
+    "build-utils/cmake-presets/presets-workflows/workflow-native.json"
+  ]
+}

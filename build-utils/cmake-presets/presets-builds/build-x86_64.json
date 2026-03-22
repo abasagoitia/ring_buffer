@@ -1,0 +1,41 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28,
+    "patch": 0
+  },
+  "include": [
+    "build-default.json",
+    "../presets-configs/config-x86_64.json"
+  ],
+  "buildPresets": [
+    {
+      "name": "build-x86_64-debug",
+      "description": "Build project for x86_64",
+      "inherits": [
+        "build-default"
+      ],
+      "configurePreset": "config-x86_64",
+      "configuration": "Debug"
+    },
+    {
+      "name": "build-x86_64-release",
+      "description": "Build project for x86_64",
+      "inherits": [
+        "build-default"
+      ],
+      "configurePreset": "config-x86_64",
+      "configuration": "Release"
+    },
+    {
+      "name": "build-x86_64-debug-test",
+      "description": "Build project for x86_64 with tests",
+      "inherits": [
+        "build-default"
+      ],
+      "configurePreset": "config-x86_64-tests",
+      "configuration": "Debug"
+    }
+  ]
+}

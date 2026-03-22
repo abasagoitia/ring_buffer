@@ -1,0 +1,32 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "config-default",
+      "hidden": true,
+      "description": "Default configuration inherited by other configure-presets",
+      "generator": "Ninja Multi-Config",
+      "cacheVariables": {
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+        "BUILD_SHARED_LIBS": "OFF",
+        "RING_BUFFER_LOG_LEVEL": "DBG",
+        "CMAKE_C_STANDARD": "99",
+        "CMAKE_C_STANDARD_REQUIRED": "ON"
+      }
+    },
+    {
+      "name": "config-default-testing",
+      "hidden": true,
+      "description": "Default configuration that enables testing inherited by presets using unittests",
+      "inherits": ["config-default"],
+      "cacheVariables": {
+        "ENABLE_RING_BUFFER_TESTS": "ON"
+      }
+    }
+  ]
+}

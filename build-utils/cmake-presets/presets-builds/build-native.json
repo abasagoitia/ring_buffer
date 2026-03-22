@@ -1,0 +1,41 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28,
+    "patch": 0
+  },
+  "include": [
+    "build-default.json",
+    "../presets-configs/config-native.json"
+  ],
+  "buildPresets": [
+    {
+      "name": "build-native-debug",
+      "description": "Build project for native",
+      "inherits": [
+        "build-default"
+      ],
+      "configurePreset": "config-native",
+      "configuration": "Debug"
+    },
+    {
+      "name": "build-native-release",
+      "description": "Build project for native",
+      "inherits": [
+        "build-default"
+      ],
+      "configurePreset": "config-native",
+      "configuration": "Release"
+    },
+    {
+      "name": "build-native-debug-test",
+      "description": "Build project for native with tests",
+      "inherits": [
+        "build-default"
+      ],
+      "configurePreset": "config-native-tests",
+      "configuration": "Debug"
+    }
+  ]
+}
